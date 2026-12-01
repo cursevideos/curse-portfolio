@@ -1,285 +1,286 @@
-\<!doctype html>
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curse — Developer Portfolio</title>
+  <meta name="description" content="Minecraft mod development projects by Curse.">
+  <link rel="stylesheet" href="styles.css">
 
-\<html lang="en"> \<head>   \<meta charset="utf-8">   \<meta name="viewport" content="width=device-width, initial-scale=1">   \<title>Curse — Developer Portfolio\</title>   \<meta name="description" content="Minecraft mod development projects by Curse.">   \<link rel="stylesheet" href="styles.css">
+  <style>
+    /* New portfolio enhancements */
 
-&#x20; \<style>     /\* New portfolio enhancements \*/      html {       scroll-behavior: smooth;     }      .hero-content {       animation: fadeUp 0.8s ease both;     }      .hero-art {       animation: fadeIn 1.1s ease both;     }      /\* Hero logo \*/     .hero-logo {       display: block;       width: 82px;       height: 82px;       object-fit: contain;       margin: 0 0 24px;       filter: drop-shadow(0 8px 20px rgba(0,0,0,0.18));     }      @media (max-width: 600px) {       .hero-logo {         width: 68px;         height: 68px;         margin-bottom: 20px;       }     }      .availability {       display: inline-flex;       align-items: center;       gap: 9px;       margin-top: 28px;       padding: 9px 14px;       border: 1px solid rgba(255,255,255,0.12);       border-radius: 30px;       background: rgba(255,255,255,0.05);       color: rgba(255,255,255,0.8);       font-size: 12px;       letter-spacing: 0.5px;     }      .availability-dot {       width: 7px;       height: 7px;       border-radius: 50%;       background: #79d99a;       box-shadow: 0 0 10px rgba(121,217,154,0.6);     }      .code-window {       position: relative;       z-index: 2;       width: 270px;       padding: 18px;       border: 1px solid rgba(255,255,255,0.14);       border-radius: 12px;       background: rgba(18,18,18,0.88);       box-shadow: 0 20px 60px rgba(0,0,0,0.25);       font-family: monospace;       transform: rotate(-4deg);       backdrop-filter: blur(12px);     }      .code-header {       display: flex;       align-items: center;       gap: 6px;       padding-bottom: 14px;       margin-bottom: 14px;       border-bottom: 1px solid rgba(255,255,255,0.1);     }      .code-circle {       width: 8px;       height: 8px;       border-radius: 50%;       background: rgba(255,255,255,0.3);     }      .code-filename {       margin-left: auto;       color: rgba(255,255,255,0.4);       font-size: 10px;     }      .code-line {       margin: 7px 0;       color: rgba(255,255,255,0.75);       font-size: 11px;       white-space: nowrap;     }      .code-purple { color: #c49aff; }     .code-orange { color: #e6a16a; }     .code-green { color: #91c995; }     .code-muted { color: #777; }      .project-card {       transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;     }      .project-card\:hover {       transform: translateY(-6px);     }      .project-card img {       transition: transform 0.45s ease;     }      .project-card\:hover img {       transform: scale(1.035);     }      .project-card > a {       display: block;       overflow: hidden;     }      .button {       transition: transform 0.25s ease, opacity 0.25s ease;     }      .button\:hover {       transform: translateY(-3px);     }      .contact-links a {       transition: transform 0.25s ease, opacity 0.25s ease;     }      .contact-links a\:hover {       transform: translateX(4px);     }      .section {       animation: fadeUp 0.7s ease both;     }      .notice {       opacity: 0.65;     }      @keyframes fadeUp {       from {         opacity: 0;         transform: translateY(22px);       }       to {         opacity: 1;         transform: translateY(0);       }     }      @keyframes fadeIn {       from { opacity: 0; }       to { opacity: 1; }     }      @media (prefers-reduced-motion: reduce) {       \*,       \*::before,       \*::after {         animation-duration: 0.01ms !important;         transition-duration: 0.01ms !important;         scroll-behavior: auto !important;       }     }   \</style>
+    html {
+      scroll-behavior: smooth;
+    }
 
-\</head>
+    .hero-content {
+      animation: fadeUp 0.8s ease both;
+    }
 
-\<body>   \<header class="topbar">     \<a class="brand" href="#top">CURSE\<span>.\</span>\</a>     \<nav>       \<a href="#client-work">Client Work\</a>       \<a href="#projects">Projects\</a>       \<a href="#about">About\</a>       \<a href="#contact">Links\</a>     \</nav>   \</header>
+    .hero-art {
+      animation: fadeIn 1.1s ease both;
+    }
 
-&#x20; \<main id="top">
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 28px;
+      padding: 9px 14px;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 30px;
+      background: rgba(255,255,255,0.05);
+      color: rgba(255,255,255,0.8);
+      font-size: 12px;
+      letter-spacing: 0.5px;
+    }
 
-```
-<!-- HERO -->
+    .availability-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #79d99a;
+      box-shadow: 0 0 10px rgba(121,217,154,0.6);
+    }
 
-<section class="hero">
-  <div class="hero-glow"></div>
+    .code-window {
+      position: relative;
+      z-index: 2;
+      width: 270px;
+      padding: 18px;
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 12px;
+      background: rgba(18,18,18,0.88);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+      font-family: monospace;
+      transform: rotate(-4deg);
+      backdrop-filter: blur(12px);
+    }
 
-  <div class="hero-content">
+    .code-header {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
 
-    <!-- YOUR LOGO -->
-    <img class="hero-logo" src="curse-logo.png" alt="Curse logo">
+    .code-circle {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.3);
+    }
 
-    <p class="eyebrow"><span class="dot"></span> JAVA · MINECRAFT MOD DEVELOPMENT</p>
+    .code-filename {
+      margin-left: auto;
+      color: rgba(255,255,255,0.4);
+      font-size: 10px;
+    }
 
-    <h1>Turning ideas<br>into <span>code.</span></h1>
+    .code-line {
+      margin: 7px 0;
+      color: rgba(255,255,255,0.75);
+      font-size: 11px;
+      white-space: nowrap;
+    }
 
-    <p class="intro">
-      I'm Curse. I build Minecraft mods, custom mechanics, and experiments
-      that change the way the game is played.
-    </p>
+    .code-purple { color: #c49aff; }
+    .code-orange { color: #e6a16a; }
+    .code-green { color: #91c995; }
+    .code-muted { color: #777; }
 
-    <div class="hero-actions">
-      <a class="button primary" href="#client-work">
-        Explore my work <span>↘</span>
-      </a>
-      <a class="button ghost" href="#contact">Find me online</a>
-    </div>
+    .project-card {
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
 
-    <div class="availability">
-      <span class="availability-dot"></span>
-      OPEN TO MINECRAFT PROJECTS
-    </div>
+    .project-card:hover {
+      transform: translateY(-6px);
+    }
 
-    <div class="hero-note">Currently experimenting with Minecraft & Java.</div>
-  </div>
+    .project-card img {
+      transition: transform 0.45s ease;
+    }
 
-  <div class="hero-art" aria-hidden="true">
-    <div class="orb orb-one"></div>
-    <div class="orb orb-two"></div>
-    <div class="grid"></div>
+    .project-card:hover img {
+      transform: scale(1.035);
+    }
 
-    <div class="floating-cube cube-a"><div></div></div>
-    <div class="floating-cube cube-b"><div></div></div>
+    .project-card > a {
+      display: block;
+      overflow: hidden;
+    }
 
-    <div class="code-window">
-      <div class="code-header">
-        <span class="code-circle"></span>
-        <span class="code-circle"></span>
-        <span class="code-circle"></span>
-        <span class="code-filename">Curse.java</span>
-      </div>
+    .button {
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
 
-      <div class="code-line"><span class="code-purple">public class</span> <span class="code-orange">Curse</span> {</div>
-      <div class="code-line">&nbsp;</div>
-      <div class="code-line">&nbsp;&nbsp;<span class="code-purple">public void</span> <span class="code-orange">create</span>() {</div>
-      <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">ideas</span>.turnIntoCode();</div>
-      <div class="code-line">&nbsp;&nbsp;}</div>
-      <div class="code-line">}</div>
-    </div>
-  </div>
-</section>
+    .button:hover {
+      transform: translateY(-3px);
+    }
 
-<!-- CLIENT WORK -->
+    .contact-links a {
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
 
-<section class="projects section" id="client-work">
-  <div class="section-heading">
-    <div>
-      <p class="eyebrow">CLIENT WORK</p>
-      <h2>Made for creators<span>.</span></h2>
-    </div>
-    <p class="section-copy">
-      Minecraft projects I've created for creators, featured in videos across YouTube.
-    </p>
-  </div>
+    .contact-links a:hover {
+      transform: translateX(4px);
+    }
 
-  <div class="project-grid">
+    .section {
+      animation: fadeUp 0.7s ease both;
+    }
 
-    <article class="project-card">
-      <a href="https://youtu.be/Suo-_Gj8RNo" target="_blank" rel="noreferrer">
-        <img src="https://img.youtube.com/vi/Suo-_Gj8RNo/hqdefault.jpg"
-             alt="Minecraft, But It's 100% Structures"
-             style="width:100%; aspect-ratio:16/9; object-fit:cover; display:block;">
-      </a>
-      <div class="project-info">
-        <div class="project-title-row">
-          <h3>100% Structures</h3>
+    .notice {
+      opacity: 0.65;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">CURSE<span>.</span></a>
+    <nav>
+      <a href="#client-work">Client Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Links</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+
+    <section class="hero">
+      <div class="hero-glow"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow"><span class="dot"></span> JAVA · MINECRAFT MOD DEVELOPMENT</p>
+
+        <h1>Turning ideas<br>into <span>code.</span></h1>
+
+        <p class="intro">
+          I'm Curse. I build Minecraft mods, custom mechanics, and experiments
+          that change the way the game is played.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#client-work">
+            Explore my work <span>↘</span>
+          </a>
+          <a class="button ghost" href="#contact">Find me online</a>
         </div>
-        <p>Minecraft, But It's 100% Structures...</p>
-        <div class="tags"><span>Wisp</span><span>Minecraft</span></div>
-        <a href="https://youtu.be/Suo-_Gj8RNo" target="_blank" rel="noreferrer">Watch video ↗</a>
-      </div>
-    </article>
 
-    <article class="project-card">
-      <a href="https://youtu.be/vPjBM4XANzA" target="_blank" rel="noreferrer">
-        <img src="https://img.youtube.com/vi/vPjBM4XANzA/hqdefault.jpg"
-             alt="Minecraft, But We GROW Every 5 Minutes"
-             style="width:100%; aspect-ratio:16/9; object-fit:cover; display:block;">
-      </a>
-      <div class="project-info">
-        <div class="project-title-row">
-          <h3>We GROW Every 5 Minutes</h3>
+        <div class="availability">
+          <span class="availability-dot"></span>
+          OPEN TO MINECRAFT PROJECTS
         </div>
-        <p>Minecraft, But We GROW Every 5 Minutes.</p>
-        <div class="tags"><span>Lil Vers</span><span>Minecraft</span></div>
-        <a href="https://youtu.be/vPjBM4XANzA" target="_blank" rel="noreferrer">Watch video ↗</a>
-      </div>
-    </article>
 
-    <article class="project-card">
-      <a href="https://youtu.be/6lhFEWNtDnw" target="_blank" rel="noreferrer">
-        <img src="https://img.youtube.com/vi/6lhFEWNtDnw/hqdefault.jpg"
-             alt="Beating Minecraft in a Maze"
-             style="width:100%; aspect-ratio:16/9; object-fit:cover; display:block;">
-      </a>
-      <div class="project-info">
-        <div class="project-title-row">
-          <h3>Beating Minecraft in a Maze</h3>
+        <div class="hero-note">Currently experimenting with Minecraft & Java.</div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="grid"></div>
+
+        <div class="floating-cube cube-a"><div></div></div>
+        <div class="floating-cube cube-b"><div></div></div>
+
+        <div class="code-window">
+          <div class="code-header">
+            <span class="code-circle"></span>
+            <span class="code-circle"></span>
+            <span class="code-circle"></span>
+            <span class="code-filename">Curse.java</span>
+          </div>
+
+          <div class="code-line"><span class="code-purple">public class</span> <span class="code-orange">Curse</span> {</div>
+          <div class="code-line">&nbsp;</div>
+          <div class="code-line">&nbsp;&nbsp;<span class="code-purple">public void</span> <span class="code-orange">create</span>() {</div>
+          <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">ideas</span>.turnIntoCode();</div>
+          <div class="code-line">&nbsp;&nbsp;}</div>
+          <div class="code-line">}</div>
         </div>
-        <p>A Minecraft project featured on my own channel.</p>
-        <div class="tags"><span>Curse (me)</span><span>Minecraft</span></div>
-        <a href="https://youtu.be/6lhFEWNtDnw" target="_blank" rel="noreferrer">Watch video ↗</a>
       </div>
-    </article>
+    </section>
 
-  </div>
-</section>
+    <!-- CLIENT WORK -->
 
-<!-- PERSONAL PROJECTS -->
-
-<section class="projects section" id="projects">
-  <div class="section-heading">
-    <div>
-      <p class="eyebrow">PERSONAL PROJECTS</p>
-      <h2>Things I've built<span>.</span></h2>
-    </div>
-    <p class="section-copy">
-      A collection of mods, plugins, and ideas brought to life through code.
-    </p>
-  </div>
-
-  <div class="project-grid">
-
-    <article class="project-card featured">
-      <div class="project-visual visual-backwards">
-        <div class="visual-label">PROJECT 01 / MOD</div>
-        <div class="pixel-scene">
-          <div class="sun"></div>
-          <div class="block-ground"></div>
-          <div class="portal"></div>
-          <div class="pixel-player"></div>
+    <section class="projects section" id="client-work">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CLIENT WORK</p>
+          <h2>Made for creators<span>.</span></h2>
         </div>
-        <span class="visual-tag">PROGRESSION, REVERSED</span>
+        <p class="section-copy">
+          Minecraft projects I've created for creators, featured in videos across YouTube.
+        </p>
       </div>
-      <div class="project-info">
-        <div class="project-title-row"><h3>Minecraft Backwards</h3><span class="number">01</span></div>
-        <p>Experimenting with reversing Minecraft's normal progression, including custom spawning and dimension behaviour.</p>
-        <div class="tags"><span>Java</span><span>Fabric</span><span>Mixins</span></div>
-      </div>
-    </article>
 
-    <article class="project-card">
-      <div class="project-visual visual-oneslot">
-        <div class="visual-label">PROJECT 02 / MOD</div>
-        <div class="inventory-mock">
-          <div class="slot active">◆</div><div class="slot"></div><div class="slot"></div>
-          <div class="slot"></div><div class="slot"></div><div class="slot"></div>
-          <div class="slot"></div><div class="slot"></div><div class="slot"></div>
-        </div>
-        <span class="visual-tag">ONE SLOT. THAT'S IT.</span>
-      </div>
-      <div class="project-info">
-        <div class="project-title-row"><h3>One Slot</h3><span class="number">02</span></div>
-        <p>A gameplay mod that limits the player to a single inventory slot, with custom inventory and HUD behaviour.</p>
-        <div class="tags"><span>Java</span><span>Fabric</span><span>Inventory</span></div>
-      </div>
-    </article>
+      <div class="project-grid">
 
-    <article class="project-card">
-      <div class="project-visual visual-twohands">
-        <div class="visual-label">PROJECT 03 / MOD</div>
-        <div class="hand-shapes"><span>✦</span><span>✦</span></div>
-        <div class="hand-caption">FIRST-PERSON RENDERING</div>
-        <span class="visual-tag">TWO HANDS</span>
-      </div>
-      <div class="project-info">
-        <div class="project-title-row"><h3>Two Hands</h3><span class="number">03</span></div>
-        <p>Exploring first-person rendering to show a second hand and rethink how held items appear.</p>
-        <div class="tags"><span>Java</span><span>Fabric</span><span>Rendering</span></div>
-      </div>
-    </article>
+        <article class="project-card">
+          <a href="https://youtu.be/Suo-_Gj8RNo" target="_blank" rel="noreferrer">
+            <img src="https://img.youtube.com/vi/Suo-_Gj8RNo/hqdefault.jpg"
+                 alt="Minecraft, But It's 100% Structures"
+                 style="width:100%; aspect-ratio:16/9; object-fit:cover; display:block;">
+          </a>
+          <div class="project-info">
+            <div class="project-title-row">
+              <h3>100% Structures</h3>
+            </div>
+            <p>Minecraft, But It's 100% Structures...</p>
+            <div class="tags"><span>Wisp</span><span>Minecraft</span></div>
+            <a href="https://youtu.be/Suo-_Gj8RNo" target="_blank" rel="noreferrer">Watch video ↗</a>
+          </div>
+        </article>
 
-    <article class="project-card">
-      <div class="project-visual visual-cursed">
-        <div class="visual-label">PROJECT 04 / MOD</div>
-        <div class="chaos"><span>?</span><span>!</span><span>↯</span><span>☻</span></div>
-        <span class="visual-tag">NORMAL MINECRAFT? NO.</span>
-      </div>
-      <div class="project-info">
-        <div class="project-title-row"><h3>Cursed Minecraft</h3><span class="number">04</span></div>
-        <p>A set of chaotic custom mechanics, from exploding trees to living blocks and unusual mob behaviour.</p>
-        <div class="tags"><span>Java</span><span>Fabric</span><span>Gameplay</span></div>
-      </div>
-    </article>
+        <article class="project-card">
+          <a href="https://youtu.be/vPjBM4XANzA" target="_blank" rel="noreferrer">
+            <img src="https://img.youtube.com/vi/vPjBM4XANzA/hqdefault.jpg"
+                 alt="Minecraft, But We GROW Every 5 Minutes"
+                 style="width:100%; aspect-ratio:16/9; object-fit:cover; display:block;">
+          </a>
+          <div class="project-info">
+            <div class="project-title-row">
+              <h3>We GROW Every 5 Minutes</h3>
+            </div>
+            <p>Minecraft, But We GROW Every 5 Minutes.</p>
+            <div class="tags"><span>Lil Vers</span><span>Minecraft</span></div>
+            <a href="https://youtu.be/vPjBM4XANzA" target="_blank" rel="noreferrer">Watch video ↗</a>
+          </div>
+        </article>
 
-    <article class="project-card">
-      <div class="project-visual visual-event">
-        <div class="visual-label">PROJECT 05 / PLUGIN</div>
-        <div class="event-screen">
-          <div class="event-cross">✣</div>
-          <div class="event-title">BLAKE<br>EVENT</div>
-          <div class="event-sub">CUSTOM EVENT SYSTEM</div>
-        </div>
-        <span class="visual-tag">SERVER EVENT PLUGIN</span>
-      </div>
-      <div class="project-info">
-        <div class="project-title-row"><h3>BlakeEvent</h3><span class="number">05</span></div>
-        <p>A Paper server plugin for custom event mechanics, including map-wide cannon effects and death-event handling.</p>
-        <div class="tags"><span>Java</span><span>Paper</span><span>Plugin</span></div>
-      </div>
-    </article>
-
-  </div>
-
-  <p class="notice">
-    Project artwork is illustrative for now — replace each visual with your own in-game screenshots when you're ready.
-  </p>
-</section>
-
-<!-- ABOUT -->
-
-<section class="about section" id="about">
-  <div class="about-box">
-    <p class="eyebrow">A LITTLE ABOUT ME</p>
-    <h2>Curious by nature.<br><span>Builder by choice.</span></h2>
-    <p>
-      I enjoy taking an idea and figuring out how to make it work inside Minecraft.
-      My projects involve Java, Fabric modding, mixins, game systems,
-      rendering experiments, and server plugins.
-    </p>
-    <div class="skill-list">
-      <span>JAVA</span>
-      <span>FABRIC</span>
-      <span>MIXINS</span>
-      <span>PAPER API</span>
-      <span>GAMEPLAY SYSTEMS</span>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-
-<section class="contact section" id="contact">
-  <p class="eyebrow">GET IN TOUCH</p>
-  <h2>Have an idea?</h2>
-  <p>Let's make something interesting.</p>
-
-  <div class="contact-links">
-    <a href="https://github.com/cursevideos" target="_blank" rel="noreferrer">
-      GitHub <span>↗</span>
-    </a>
-    <a href="#top">Back to top <span>↑</span></a>
-  </div>
-</section>
-```
-
-&#x20; \</main>
-
-&#x20; \<footer>
-&#x20;   \<span>CURSE © 2026\</span>
-&#x20;   \<span>Built with curiosity.\</span>
-&#x20; \</footer>
-\</body>
-\</html>
+        <article class="project-card">
+          <a href="https://youtu.be/6lhFEWNtDnw" target="_blank" rel="noreferrer">
+            <img src="https://
